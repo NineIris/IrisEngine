@@ -1,0 +1,16 @@
+C:\Users\inval\Documents\ReFormer\ReFormer\bin\Debug\net11.0\ReFormer.exe
+C:\Users\inval\Documents\ReFormer\ReFormer\bin\Debug\net11.0\ReFormer.deps.json
+C:\Users\inval\Documents\ReFormer\ReFormer\bin\Debug\net11.0\ReFormer.runtimeconfig.json
+C:\Users\inval\Documents\ReFormer\ReFormer\bin\Debug\net11.0\ReFormer.runtimeconfig.dev.json
+C:\Users\inval\Documents\ReFormer\ReFormer\bin\Debug\net11.0\ReFormer.dll
+C:\Users\inval\Documents\ReFormer\ReFormer\bin\Debug\net11.0\ReFormer.pdb
+C:\Users\inval\Documents\ReFormer\ReFormer\obj\Debug\net11.0\ReFormer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\inval\Documents\ReFormer\ReFormer\obj\Debug\net11.0\ReFormer.AssemblyInfoInputs.cache
+C:\Users\inval\Documents\ReFormer\ReFormer\obj\Debug\net11.0\ReFormer.AssemblyInfo.cs
+C:\Users\inval\Documents\ReFormer\ReFormer\obj\Debug\net11.0\ReFormer.csproj.CoreCompileInputs.cache
+C:\Users\inval\Documents\ReFormer\ReFormer\obj\Debug\net11.0\ReFormer.dll
+C:\Users\inval\Documents\ReFormer\ReFormer\obj\Debug\net11.0\refint\ReFormer.dll
+C:\Users\inval\Documents\ReFormer\ReFormer\obj\Debug\net11.0\ReFormer.pdb
+C:\Users\inval\Documents\ReFormer\ReFormer\obj\Debug\net11.0\ReFormer.genruntimeconfig.cache
+C:\Users\inval\Documents\ReFormer\ReFormer\obj\Debug\net11.0\ref\ReFormer.dll
+C:\Users\inval\Documents\ReFormer\ReFormer\obj\Debug\net11.0\ReFormer.csproj.Up2Date
