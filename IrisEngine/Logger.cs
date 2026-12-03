@@ -33,7 +33,7 @@ public class Logger
     public static void Log(string message)
     {
 
-        AnsiConsole.MarkupLine($"[Grey][Bold]WARNING[/][/] | {message}");
+        AnsiConsole.MarkupLine($"[Grey][Bold]LOG[/][/] | {message}");
 
 
     }

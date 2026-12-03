@@ -1,20 +1,27 @@
 using IrisEngine;
-using IrisEngine.GameObjects;
+using IrisEngine.Collisions.DD;
+using IrisEngine.GameObjects.DD;
+using Raylib_cs;
 using System.Numerics;
+
 public class Name
 {
     
     public static void Main()
     {
         
-        Sprite2D test = new Sprite2D("Test", new Vector2(1280/2,720/2), 45, "test.png");  
+        Circle test = new Circle("test", new Vector2(1280/2,720/2),0,100,Color.Black);
+        Circle test2 = new Circle("test", new Vector2(1280/2,720/2),0,100,Color.Black);
 
-        test.DeltaUpdateScript = (delta) =>
+        test.DeltaUpdateScript = delta =>
         {
-            test.Rotate(15*delta);
+          test.Position.X = Raylib.GetMouseX();
+          test.Position.Y = Raylib.GetMouseY();
+          Logger.Log($"Touching: {Collisions2D.CircleToCircle(test,test2)}");
         };
 
         GameThread.PendingUpdates.Add(test);
+        GameThread.PendingUpdates.Add(test2);
 
         GameThread.Start();
 

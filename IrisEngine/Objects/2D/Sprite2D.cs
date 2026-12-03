@@ -1,4 +1,4 @@
-namespace IrisEngine.GameObjects;
+namespace IrisEngine.GameObjects.DD;
 using System.Numerics;
 using Raylib_cs;
 using System.IO;
@@ -18,7 +18,9 @@ public class Sprite2D : GameObject2D
 
     public override void Draw()
     {
-        
+
+        base.Draw();
+
         if (Texture == null)
         {   
             if (File.Exists(TexturePath)) 
@@ -39,7 +41,7 @@ public class Sprite2D : GameObject2D
             Color.White
         );
 
-        DrawScript?.Invoke();
+        
 
     }
 

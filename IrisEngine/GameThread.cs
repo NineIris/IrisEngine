@@ -19,7 +19,8 @@ class GameThread
         {
             
             //Creates window and sets FPS
-            //Add more paramaters to make it more dynamic later
+            
+            Raylib.SetConfigFlags(ConfigFlags.ResizableWindow);
 
             Raylib.InitWindow(1280,720,"IrisEngine");
             Raylib.SetTargetFPS(60);

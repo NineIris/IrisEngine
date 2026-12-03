@@ -4,7 +4,7 @@ using System.Numerics;
 public abstract class GameObject2D : GameObject
 {
 
-    public Vector2 Position {get; set;}
+    public Vector2 Position;
     public float Rotation {get; private set;}
 
     public GameObject2D(string name, Vector2 position, float rotation) : base(name)
