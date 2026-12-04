@@ -166,12 +166,12 @@ class Collisions2D
             return false;
         }
         
-        if (group3_max < group5_min || group3_max < group5_min)
+        if (group3_max < group5_min || group5_max < group3_min)
         {
             return false;
         }
         
-        if (group4_max < group6_min || group4_max < group6_min)
+        if (group4_max < group6_min || group6_max < group4_min)
         {
             return false;
         }  

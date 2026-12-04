@@ -10,11 +10,18 @@ public class Name
     public static void Main()
     {
         
-        AnimatedSprite2D test = new AnimatedSprite2D("test", new Vector2(1280/2,720/2),0,"RGB.png",new Vector2(16,16),1);
-        test.Animations.Add("Main",[0,1,2]);
-        test.CurrentAnimation = "Main";
+        Rect test = new Rect("test",new Vector2(1280/2,720/2), 45, new Vector2(200,200), Color.Red);
+        Rect test2 = new Rect("test",new Vector2(1280/2,720/2), 45, new Vector2(200,200), Color.Blue);
+
+        test.DeltaUpdateScript = delta =>
+        {
+          test.Position.X = Raylib.GetMouseX();
+          test.Position.Y = Raylib.GetMouseY();
+          Logger.Log($"Touching: {Collisions2D.RectToRect(test2,test)}");
+        };
 
         GameThread.PendingUpdates.Add(test);
+        GameThread.PendingUpdates.Add(test2);
 
         GameThread.Start();
 
