@@ -15,7 +15,7 @@ public class Rect : GameObject2D
         RectColor = color;
     }
 
-    public override void Draw()
+    public override void Draw() 
     {
 
         base.Draw();
