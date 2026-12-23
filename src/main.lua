@@ -1,0 +1,1 @@
+Iris.Log("Lua is working!")
